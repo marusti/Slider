@@ -1,0 +1,8 @@
+placeholder             = Erstellt einen responsiven Slider.
+description		        = <p>Auf moziloCMS CoinSlider basierend. Generiert einen responsive Slideshow aus Bildern einer mozilo-Galerie. Konfiguration für Anzeige der Bildunterschrift, Geschwindigkeit und Art der Animation verfügbar.</p><p>Folgende Animationen können ausgewählt werden:</p><ul><li>Fade</li><li>SlideInRight</li><li>keine</li></ul>
+config_caption          = Soll, wenn vorhanden, die Bildunterschrift angezeigt werden?
+config_caption_yes      = ja
+config_caption_no       = nein
+config_speed            = Geschwindigkeit der Bildübergänge (Standard: 3000 = 3 Sekunden)
+config_animation        = Art der Animation für Bildübergänge
+config_animation_none   = keine

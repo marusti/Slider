@@ -1,0 +1,2 @@
+error_nogallery 	= Es existiert keine Galerie mit dem Namen "{PARAM1}".
+error_nopictures 	= Die Galerie "{PARAM1}" existiert nicht oder es existieren keine Bilder in der Galerie.
